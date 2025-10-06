@@ -1,0 +1,8 @@
+.env
+venv
+env
+VENV 
+migrations
+.devconatiner/.env
+
+shop_serv_env
